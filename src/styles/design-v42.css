@@ -28,3 +28,6 @@
  /* Balance the existing 1px bottom border around the vertical content center. */
  .v42-renderer[data-variant=pricing] .v42-header{padding-block-start:1px}
 }
+
+/* Verified frozen line-box trial; percentage preserves natural line flow. */
+@media(min-width:810px){.v42-renderer[data-variant=api] .v42-hero h1{line-height:120%}}

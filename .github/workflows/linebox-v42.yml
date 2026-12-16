@@ -22,7 +22,7 @@ jobs:
       - run: gh run download 49721839116 -n design-oracle-v42 -D baseline-v42
         env:
           GH_TOKEN: ${{ github.token }}
-      - run: node scripts/linebox-v42.mjs
+      - run: node scripts/linebox-v42.mjs --integrated
       - uses: actions/upload-artifact@v4
         if: always()
         with:
