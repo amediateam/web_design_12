@@ -1,0 +1,13 @@
+{
+  "v1": "recovery/acceptance.json",
+  "originalSourceRecovery": "HOLD",
+  "originalRouter": "HOLD",
+  "visualParity": "HOLD",
+  "apiParity": "HOLD",
+  "fullGraph": "HOLD",
+  "esmAudit": "PENDING_CI",
+  "componentLab": "IMPLEMENTED_INDEPENDENTLY",
+  "browser": "PENDING_CI",
+  "lockfile": "PENDING_CI",
+  "deployment": "NOT_REQUESTED"
+}
