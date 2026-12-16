@@ -1,0 +1,26 @@
+name: Same viewport design oracle V4
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: [scripts/design-oracle-v4.mjs, src/pages/DesignLabV4.tsx, src/styles/design-v4.css, .github/workflows/design-v4.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - run: npx playwright install chromium
+      - run: node scripts/design-oracle-v4.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: design-oracle-v4
+          path: artifacts/design-v4/

@@ -18,19 +18,19 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: npm test
       - run: npm run build
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install chromium
       - run: npm run test:browser
-      - run: gh run download 49716395758 -n recovery-v2-build -D baseline-browser
+      - run: gh run download 49717474611 -n recovery-v3-build -D baseline-browser
         env:
           GH_TOKEN: ${{ github.token }}
       - run: |
           python3 -m venv /tmp/v3-raster-env
           /tmp/v3-raster-env/bin/pip install pillow==11.3.0
-          /tmp/v3-raster-env/bin/python scripts/compare-v2-raster.py
+          /tmp/v3-raster-env/bin/python scripts/compare-v3-raster.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: recovery-v3-build
+          name: recovery-v4-build
           path: |
             dist
             package-lock.json

@@ -1,0 +1,18 @@
+{
+  "v3": "recovery/acceptance-v3.json",
+  "baselineCI": "PASS",
+  "frontier": "PENDING_CI",
+  "sameViewportOracle": "PENDING_CI",
+  "localBrowser": "PENDING_CI",
+  "localRaster": "PENDING_CI",
+  "renderer": "EXPERIMENTAL_OPT_IN",
+  "fontParity": "HOLD",
+  "breakpoint": "HYPOTHESIS",
+  "originalSource": "HOLD",
+  "originalMotion": "HOLD",
+  "originalContracts": "HOLD",
+  "visualParity": "HOLD",
+  "apiParity": "HOLD",
+  "fullGraph": "HOLD",
+  "deployment": "NOT_REQUESTED"
+}

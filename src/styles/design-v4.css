@@ -1,0 +1,17 @@
+/* Opt-in V4, scoped; no original assets. Breakpoint 1000 is a calibration hypothesis. */
+.v4-renderer{--v4-gutter:20px;--v4-duration:600ms;--v4-ease:cubic-bezier(.22,1,.36,1);font-family:Inter,Arial,sans-serif;color:#000;background:#fff;min-height:100vh}
+.v4-renderer .v4-header{max-width:none;margin:0;height:72px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ddd}
+.v4-renderer .v4-header button{display:none}.v4-renderer .v4-header nav{display:flex;gap:20px}
+.v4-renderer .v4-main{max-width:none;margin:0;padding:0}
+.v4-renderer .v4-hero{padding:103.59375px var(--v4-gutter) 40px}
+.v4-renderer .v4-hero h1{font-size:40px;line-height:1.1;letter-spacing:-.02em;font-weight:500;margin:0;max-width:none}
+.v4-renderer .v4-hero p{max-width:65ch}
+.v4-renderer[data-variant=api] .v4-hero{padding-top:198px;background:#171717;color:#fff}
+.v4-renderer[data-variant=api] .v4-hero h1{font-size:32px;line-height:1.2;max-width:427px}
+.v4-renderer[data-variant=pricing] .v4-hero{padding-top:72px;--v4-gutter:32px}
+.v4-renderer[data-variant=pricing] .v4-hero h1{max-width:820px}
+.v4-renderer .v4-notice{font-size:14px}.v4-renderer .v4-motion{padding:20px}
+.v4-renderer .v4-motion-dot{height:24px;width:24px;background:#111;border-radius:50%;margin:20px 0;transition:transform var(--v4-duration) var(--v4-ease)}
+.v4-renderer .v4-motion-dot[data-active=true]{transform:translateX(80px)}
+@media(max-width:1000px){.v4-renderer .v4-header{height:64px}.v4-renderer .v4-header button{display:block}.v4-renderer .v4-header nav{display:none}.v4-renderer .v4-header nav[data-open=true]{display:flex;position:absolute;top:64px;right:20px;background:white;padding:12px;z-index:1;flex-direction:column;align-items:flex-start}.v4-renderer .v4-hero{padding-top:111.59375px}.v4-renderer[data-variant=api] .v4-hero{padding-top:96px}.v4-renderer[data-variant=api] .v4-hero h1{font-size:24px}.v4-renderer[data-variant=pricing] .v4-hero{padding-top:40px;--v4-gutter:20px}.v4-renderer[data-variant=pricing] .v4-hero h1{font-size:32px;max-width:none}}
+@media(prefers-reduced-motion:reduce){.v4-renderer .v4-motion-dot{transition:none}}
