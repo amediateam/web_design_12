@@ -1,0 +1,16 @@
+{
+  "v2": "recovery/acceptance-v2.json",
+  "baselineCI": "PASS",
+  "frontier": "PENDING_CI",
+  "runtime": "PENDING_CI",
+  "localBrowser": "PENDING_CI",
+  "localRaster": "PENDING_CI",
+  "originalSource": "HOLD",
+  "originalRouter": "HOLD",
+  "originalComponentContracts": "HOLD",
+  "originalMotion": "HOLD",
+  "visualParity": "HOLD",
+  "apiParity": "HOLD",
+  "fullGraph": "HOLD",
+  "deployment": "NOT_REQUESTED"
+}
