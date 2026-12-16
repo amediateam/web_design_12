@@ -1,0 +1,6 @@
+path,viewport_width,selector,field,original,local,absolute_error,status
+/,375,h1,height,88,132,44,HOLD_NATURAL_WRAPPING
+/,520,h1,height,88,44,44,HOLD_NATURAL_WRAPPING
+/,540,h1,height,88,44,44,HOLD_NATURAL_WRAPPING
+/pricing,360,h1,height,140.75,105.5625,35.1875,HOLD_NATURAL_WRAPPING
+/pricing,375,h1,height,140.75,105.5625,35.1875,HOLD_NATURAL_WRAPPING

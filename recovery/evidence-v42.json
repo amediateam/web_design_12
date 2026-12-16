@@ -1,0 +1,169 @@
+{
+  "baseline": {
+    "commit": "5fba72a9beb53ddcae70876c3389f9e13d758541",
+    "run": 49721305111,
+    "conclusion": "success",
+    "modules": 171,
+    "edges": 927,
+    "exportEntries": 928,
+    "esm": "PRESERVED_NO_REFETCH"
+  },
+  "discovery": {
+    "commit": "2456d2414e963c7eee91948b17c2714eba686321",
+    "run": 49721508336,
+    "artifact": 16964746279,
+    "zipSha256": "5be5d1cef38b933fcd5cb581b1f3fd4f8ff14be7ed6dc2a12084592d67bc97bf",
+    "jsonSha256": "76a1b06f896c61211d138d4673f1d0222c8b476fc3afbad7faac21f022cc58a9",
+    "samples": 33,
+    "probes": 26,
+    "homeWrap": [
+      576,
+      577
+    ],
+    "typography": [
+      809,
+      810
+    ],
+    "apiY": [
+      999,
+      1000
+    ],
+    "pricingGutter": [
+      999,
+      1000
+    ]
+  },
+  "preIntegration": {
+    "commit": "126c6ce34122c209b030c6d9138ada6c9b0fa788",
+    "oracleRun": 49721839116,
+    "oracleArtifact": 16964647598,
+    "oracleZipSha256": "a0cbe1e8a30f72ae6dc10a30fe9ae540ef709433b8065fc99ceb0fa439cd4780",
+    "oracleJsonSha256": "17bec9bc3a78a8642ed84a5ecf5cb259fc6b65bd84e7395d139a6f65c0f6e6b8",
+    "historicalExact": 192,
+    "freshExact": 386,
+    "extendedExact": 638,
+    "wordingTrial": {
+      "historicalProtected": 189,
+      "freshProtected": 377,
+      "status": "REJECTED",
+      "lostMatch": "Pricing H1 height at 480px (35.1875px error)"
+    }
+  },
+  "trial": {
+    "commit": "2af4bdb0350c6638875dcbf5671124c0bfeec4de",
+    "run": 49722393431,
+    "artifact": 16964742931,
+    "zipSha256": "a7f776cfee49cc4c202ccae50dc066d46cdc942a1df0b05f0e28cbfb3d1c7810",
+    "reportSha256": "87338e2f0372cf40a6a8f2e8380963310914dcc78b36ffbb96afc59f26d68a3e",
+    "historicalExact": 194,
+    "freshExact": 391,
+    "extendedExact": 647,
+    "wideExact": 9,
+    "worse": 0
+  },
+  "integrated": {
+    "commit": "e85ccb0085f1396b9c89eb4589d035d85b165c74",
+    "run": 49725443759,
+    "conclusion": "success",
+    "artifact": 16964729036,
+    "zipSha256": "dfd00aa8be7df2057239de54088beb8c576475d62b5874bdee4b8826e8e09de8",
+    "reportSha256": "95d72b13b2ed027e94d58187bea2feb45ead557bd08413ff2a985dc5336f683a",
+    "sourceHash": "17bec9bc3a78a8642ed84a5ecf5cb259fc6b65bd84e7395d139a6f65c0f6e6b8",
+    "network": "localhost only",
+    "actualCssMatchesTrial": 652,
+    "wideExact": 9,
+    "wideTotal": 9,
+    "historical": {
+      "total": 194,
+      "exact": 194,
+      "protected": 192,
+      "protectedPass": 192
+    },
+    "fresh": {
+      "total": 393,
+      "exact": 391,
+      "protected": 386,
+      "protectedPass": 386
+    },
+    "extended": {
+      "total": 652,
+      "exact": 647,
+      "protected": 638,
+      "protectedPass": 638,
+      "worse": 0
+    }
+  },
+  "finalOracle": {
+    "commit": "e85ccb0085f1396b9c89eb4589d035d85b165c74",
+    "run": 49725443748,
+    "conclusion": "success",
+    "artifact": 16966620265,
+    "zipSha256": "b726aa80d1be7c8c15a3553ae7a7b7b267db95a88e3980b52780182624fd07fe",
+    "jsonSha256": "b15fa8c7c63150e99fff86770ecf3e745dc8f6c18a168311c92cc3abcfc425fe",
+    "samples": 57,
+    "measured": 57,
+    "comparisons": 652,
+    "exact": 647,
+    "improved": 28,
+    "worse": 0,
+    "unchanged": 624,
+    "historicalProtected": 190,
+    "historicalProtectedPass": 190,
+    "historicalExact": 194,
+    "freshProtected": 378,
+    "freshProtectedPass": 378,
+    "freshExact": 391,
+    "oldRegressionsResolved": 5,
+    "oldRegressionsTotal": 6,
+    "split": {
+      "historical": {
+        "total": 200,
+        "exact": 200
+      },
+      "boundary": {
+        "total": 69,
+        "exact": 69
+      },
+      "holdout": {
+        "total": 138,
+        "exact": 136
+      },
+      "new-boundary": {
+        "total": 76,
+        "exact": 76
+      },
+      "new-holdout": {
+        "total": 169,
+        "exact": 166
+      }
+    },
+    "stop": null
+  },
+  "browser": {
+    "commit": "e85ccb0085f1396b9c89eb4589d035d85b165c74",
+    "run": 49725443783,
+    "conclusion": "success",
+    "artifact": 16964923529,
+    "zipSha256": "30b1b0ed3ddc0dacd6aa690179678e5eafa7bfdcd1c7d61ace791f9c06efe57c",
+    "reportSha256": "a37c158763097561943170ee8c4be9d2a08331c26575069cd417b283caeb4a20",
+    "rasterSha256": "413a3e5b7d10476ad2f3cd7913c68671836c319c569e284d18d067e4dabfb1a2",
+    "tests": 111,
+    "passed": 111,
+    "unitPassed": 4,
+    "flaky": 0,
+    "failed": 0,
+    "skipped": 0,
+    "buildMs": 754,
+    "pngVerified": 54,
+    "pixelExact": 54,
+    "byteExact": 54,
+    "directByteComparison": 54,
+    "lockfileSha256": "0c89f1812484097bc237e41ac20e1466abea631efd29ce7b715ae2a0975c1b5b"
+  },
+  "remaining": {
+    "count": 5,
+    "absoluteErrorSumPx": 202.375,
+    "status": "HOLD_NATURAL_WRAPPING"
+  },
+  "deployment": "NOT_REQUESTED"
+}
