@@ -1,0 +1,6 @@
+path,property,narrow_max_px,wide_min_px,narrow_value,wide_value,status
+/api,h1_font_size,809,810,24px,32px,PASS_OBSERVED_INTEGER_BRACKET
+/pricing,h1_font_size,809,810,32px,40px,PASS_OBSERVED_INTEGER_BRACKET
+/pricing,header_nav_visibility,809,810,hidden,visible,PASS_OBSERVED_INTEGER_BRACKET
+/api,h1_y,900,1024,160px,270px,HOLD_EXACT_BOUNDARY
+/pricing,h1_gutter,900,1024,24px,32px,HOLD_EXACT_BOUNDARY

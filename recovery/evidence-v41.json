@@ -1,0 +1,136 @@
+{
+  "baseline": {
+    "commit": "0ee65b2d65ea8b409188505b2a66a8fd1d866bb8",
+    "finalRun": 49719975589,
+    "status": "success",
+    "historicalModuleRecordsPreserved": 149,
+    "historicalEdgesPreserved": 889
+  },
+  "esm": {
+    "commit": "f251546d1023022f4062a4754c9e742d1fe10b0b",
+    "run": 49720538009,
+    "artifact": 16963718847,
+    "zipSha256": "51bdc9b7956f3757115b3bd516248db10e3fe1b60ea398994a476bfad1a493ae",
+    "files": {
+      "cumulative-edges.csv": "6e1f3339aeff0169cfbb1d4d0ff31f124ec8b158c57190baf8fc8374b8c3c5f1",
+      "cumulative-modules.csv": "3ce9a4267150b387fbd98e66bf100a6af1122b1932905fb1efc62962fdd45d8d",
+      "esm-delta.json": "91dcd090c8847d4de3dc0608f5efd83d9c6c29527dc89dc309f970855a85cc1e"
+    },
+    "attempted": 22,
+    "fetched": 22,
+    "parseOK": 22,
+    "http200": 44,
+    "emptyMaps": 22,
+    "cumulativeEmptyMaps": 170,
+    "modules": 171,
+    "edges": 927,
+    "staticEdges": 840,
+    "dynamicEdges": 87,
+    "exportEntries": 928,
+    "bytes": 7353114,
+    "remainingAllowedLiteralQueue": 0,
+    "edgesToFetched": 926,
+    "externalExcludedEdges": 1,
+    "nonliteralDynamicImports": 1,
+    "stop": null
+  },
+  "wrapping": {
+    "commit": "177b4c7d9540d00e60f304bb367898373ac10bea",
+    "run": 49720638917,
+    "artifact": 16963916419,
+    "zipSha256": "0b27d81e76dbae87f4d4789b4152ff701a5af066b21efc393a9d8c4ae49ff8bf",
+    "jsonSha256": "366273892986f8c8d59493524207f6b60f6833a94b0a0fc3b9a4f62397789f1d",
+    "samples": 18,
+    "breakpointProbes": 16,
+    "api": {
+      "narrowMax": 809,
+      "wideMin": 810
+    },
+    "pricing": {
+      "narrowMax": 809,
+      "wideMin": 810
+    },
+    "pricingDesktopNavItems": 4,
+    "pricingDesktopNavWidth": 407.234375,
+    "pricingTextWrap": "balance",
+    "stop": null
+  },
+  "oracle": {
+    "commit": "e9c2dc1c73ef2411f16ab7ffc5c4e57e37d02214",
+    "run": 49720929746,
+    "artifact": 16963377379,
+    "zipSha256": "9a836f9fd1740b75c713cae54ba19a2090a8418e2c88f33389cb02f0cc68ee4d",
+    "jsonSha256": "92a301ae09735eb728055d946b09a043634bd45aec966ec568c51ccb1cc874c1",
+    "frozenHistorical": {
+      "total": 194,
+      "measured": 194,
+      "protected": 171,
+      "protectedPass": 171,
+      "oldRegressions": 16,
+      "resolved": 16,
+      "exact": 190
+    },
+    "fresh": {
+      "samples": 36,
+      "measured": 36,
+      "comparisons": 393,
+      "improved": 58,
+      "worse": 6,
+      "unchanged": 329,
+      "exact": 378,
+      "nonexact": 15,
+      "historical": {
+        "samples": 18,
+        "comparisons": 200,
+        "exact": 196,
+        "improved": 23,
+        "worse": 0
+      },
+      "boundary": {
+        "samples": 6,
+        "comparisons": 62,
+        "exact": 58,
+        "improved": 14,
+        "worse": 3
+      },
+      "holdout": {
+        "samples": 12,
+        "comparisons": 131,
+        "exact": 124,
+        "improved": 21,
+        "worse": 3,
+        "widths": [
+          360,
+          540,
+          900,
+          1152
+        ]
+      }
+    },
+    "stop": null,
+    "limitations": "Fresh comparison counts differ from frozen oracle due to selector availability. Common visible selectors only; nav presence at 810/900 additionally observed separately. Different independent text/font metrics; no original glyph or raster parity. Historical resolution defined as candidate error no worse than V3 baseline; not necessarily exact."
+  },
+  "browser": {
+    "commit": "e9c2dc1c73ef2411f16ab7ffc5c4e57e37d02214",
+    "run": 49720929724,
+    "artifact": 16962894317,
+    "zipSha256": "63d4ad6f6857080b4b7892a9b9f556a5da640d55b80f8557575ef712f3b54686",
+    "reportSha256": "09cb56cd988052cd8a4a47820238d867383e5d42ad6310016e7990c19665417a",
+    "rasterSha256": "413a3e5b7d10476ad2f3cd7913c68671836c319c569e284d18d067e4dabfb1a2",
+    "tests": 99,
+    "passed": 99,
+    "baselineTests": 87,
+    "newTests": 12,
+    "flaky": 0,
+    "failed": 0,
+    "skipped": 0,
+    "unitPassed": 4,
+    "buildMs": 1110,
+    "pngVerified": 54,
+    "protectedPairs": 54,
+    "pixelExact": 54,
+    "byteExact": 54,
+    "lockfileUnchanged": true,
+    "lockfileSha256": "0c89f1812484097bc237e41ac20e1466abea631efd29ce7b715ae2a0975c1b5b"
+  }
+}

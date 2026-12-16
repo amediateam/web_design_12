@@ -1,0 +1,7 @@
+path,split,viewport_width,field,original,v4,v41,status
+/,holdout,540,height,88,88,44,HOLD_TEXT_WRAP
+/api,boundary,810,y,160,160,270,HOLD_SEPARATE_VERTICAL_BREAKPOINT
+/api,holdout,900,y,160,160,270,HOLD_SEPARATE_VERTICAL_BREAKPOINT
+/pricing,boundary,810,x,24,20,32,HOLD_INTERMEDIATE_GUTTER
+/pricing,boundary,810,width,762,770,746,HOLD_INTERMEDIATE_GUTTER
+/pricing,holdout,900,x,24,20,32,HOLD_INTERMEDIATE_GUTTER
