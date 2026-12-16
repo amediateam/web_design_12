@@ -1,0 +1,2 @@
+# V4.1 — independent text wrapping and geometry experiment
+V4 final CI 49719975589 successful. Frozen V4 remains accessible; new explicit ?renderer=v41. Independent rewritten headings, natural CSS wrapping; no artificial height, no original text or fonts. 810px observed boundary for API/Pricing. Pricing header nav width from measured geometry and four links; narrow footer nav is not comparable. Historical frozen oracle and fresh same viewport comparisons, new holdouts 360/540/900/1152. Pending CI. All source, glyph and original raster holds remain.

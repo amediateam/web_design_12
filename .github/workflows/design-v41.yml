@@ -1,0 +1,30 @@
+name: V4.1 differential acceptance
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: [scripts/design-oracle-v41.mjs, src/pages/DesignLabV41.tsx, src/styles/design-v41.css, .github/workflows/design-v41.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  observe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - run: npx playwright install chromium
+      - run: gh run download 49719643264 -n design-oracle-v4 -D baseline-v4
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: node scripts/design-oracle-v41.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: design-oracle-v41
+          path: artifacts/design-v41/

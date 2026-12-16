@@ -10,9 +10,11 @@ const RouteReference = lazy(() => import('../pages/RouteReference'));
 const ComponentLab = lazy(() => import('../pages/ComponentLab'));
 const ObservationLab = lazy(() => import('../pages/ObservationLab'));
 const DesignLabV4 = lazy(() => import('../pages/DesignLabV4'));
+const DesignLabV41 = lazy(() => import('../pages/DesignLabV41'));
 const NotFound = lazy(() => import('../pages/NotFound'));
 export default function App(){
  const location=useLocation();const p=location.pathname;
+ if(new URLSearchParams(location.search).get('renderer')==='v41'&&(p==='/'||p==='/api'||p==='/pricing'))return <Suspense fallback={<p role="status">Loading experiment…</p>}><DesignLabV41 path={p}/></Suspense>;
  if(new URLSearchParams(location.search).get('renderer')==='v4'&&(p==='/'||p==='/api'||p==='/pricing'))return <Suspense fallback={<p role="status">Loading experiment…</p>}><DesignLabV4 path={p}/></Suspense>;
  return <Layout><Suspense fallback={<p role="status">Loading page…</p>}><Routes>
  <Route path="/" element={<Home/>}/><Route path="/pricing" element={<Pricing/>}/><Route path="/api" element={<Developers/>}/><Route path="/interactive-avatars" element={<Avatars/>}/>

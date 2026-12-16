@@ -1,0 +1,15 @@
+{
+  "v4": "recovery/acceptance-v4.json",
+  "baseline": "PASS",
+  "esm": "PASS_22",
+  "wrapping": "MEASURED",
+  "breakpoint": "OBSERVED_809_810_API_PRICING",
+  "candidate": "OPT_IN_PENDING_DIFFERENTIAL",
+  "browser": "PENDING",
+  "protected": "PENDING",
+  "originalSource": "HOLD",
+  "originalVisual": "HOLD",
+  "originalMotion": "HOLD",
+  "api": "HOLD",
+  "deployment": "NOT_REQUESTED"
+}
