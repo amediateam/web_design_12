@@ -30,7 +30,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: recovery-v41-build
+          name: recovery-v42-build
           path: |
             dist
             package-lock.json

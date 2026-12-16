@@ -1,0 +1,12 @@
+{
+  "baseline": "PASS",
+  "esm": "PRESERVED_NO_REPEAT",
+  "spacingDiscovery": "OBSERVED_999_1000",
+  "candidate": "OPT_IN_PENDING_CI",
+  "historical": "PENDING",
+  "fresh": "PENDING",
+  "browser": "PENDING",
+  "glyph": "HOLD",
+  "originalVisual": "HOLD",
+  "deployment": "NOT_REQUESTED"
+}
