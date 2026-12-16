@@ -1,0 +1,191 @@
+{
+  "source": "runtime artifact 16963000270",
+  "routes": [
+    {
+      "path": "/",
+      "linkObserved": true,
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "path": "/about",
+      "linkObserved": true,
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/ai-governance",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/api",
+      "linkObserved": true,
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "path": "/blog",
+      "linkObserved": true,
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "path": "/blog/cara-4-1-express",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/cara-4-1",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/case-studies",
+      "linkObserved": true,
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "path": "/changelog",
+      "linkObserved": true,
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "path": "/compare",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/data-processing",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/docs/integrations/livekit/overview",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/docs/introduction/overview",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/docs/javascript-sdk/quickstart",
+      "linkObserved": true,
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "path": "/get-demo",
+      "linkObserved": true,
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "path": "/integrations",
+      "linkObserved": true,
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "path": "/interactive-avatars",
+      "linkObserved": true,
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "path": "/llms.txt",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/pricing",
+      "linkObserved": true,
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "path": "/privacy-policy",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/research",
+      "linkObserved": true,
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "path": "/resources/glossary",
+      "linkObserved": true,
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "path": "/resources/guides",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/terms-of-service",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/tools",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/tools/latency-benchmark",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/docs/integrations/livekit/quickstart",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/docs/api-reference",
+      "linkObserved": true,
+      "status": 307,
+      "redirect": "/docs/api-reference/overview"
+    },
+    {
+      "path": "/pricing.md",
+      "linkObserved": true,
+      "status": null,
+      "redirect": null
+    },
+    {
+      "path": "/docs",
+      "linkObserved": false,
+      "status": 308,
+      "redirect": "/docs/introduction/overview"
+    }
+  ]
+}

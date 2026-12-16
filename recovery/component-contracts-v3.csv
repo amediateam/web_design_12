@@ -1,0 +1,7 @@
+component,confirmed_observation,unresolved,implementation_status
+AgentFlow,public integration options and agent capabilities,original props and state machine,HOLD_ORIGINAL
+HalfTone,ESM dependency metadata,shader pattern and rendering,HOLD_ORIGINAL
+ProgressBar,ESM dependency metadata,trigger and timing,HOLD_ORIGINAL
+SlottedFaceCarousel,public avatar categories and repeated cards,original gestures slots and timing,HOLD_ORIGINAL
+LogosCarousel,public partner image elements,original spacing and motion,HOLD_ORIGINAL
+ObservedCapabilities,public use cases and integration options,original component not claimed,LOCAL_PASS

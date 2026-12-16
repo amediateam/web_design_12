@@ -1,0 +1,10 @@
+profile,path,original_viewport_w,original_viewport_h,original_doc_h,original_h1_font_px,original_h1_line_height_px,original_h1_tracking_px,original_h1_x,original_h1_y,original_h1_w,original_h1_h,initial_animations,settled_animations,local_viewport_w,local_viewport_h,local_h1_font_px,local_h1_x,local_h1_y,local_h1_w,local_h1_h,viewport_match
+desktop,/,1280,800,14223,40,44,-0.8,20,175.59375,1240,44,90,61,1280,720,80,64,259.375,756.359375,244.78125,MISMATCH
+desktop,/api,1280,800,4608,32,38.4,-0.64,20,270,427,115.21875,0,0,1280,720,80,64,227.390625,756.359375,163.1875,MISMATCH
+desktop,/pricing,1280,800,6301,40,44,-0.8,32,144,820,88,0,0,1280,720,32,64,195.234375,1152,48,MISMATCH
+tablet,/,768,1024,17221,40,44,-0.8,20,175.59375,728,44,82,69,768,1024,53.76,24,211.078125,508.171875,164.484375,EXACT
+tablet,/api,768,1024,4973,24,28.8,-0.48,20,160,427,57.59375,0,0,768,1024,53.76,24,179.09375,508.171875,109.65625,EXACT
+tablet,/pricing,768,1024,9254,32,35.2,-0.64,20,104,728,70.375,0,0,768,1024,32,24,164.515625,720,48,EXACT
+mobile,/,393,851,16945,40,44,-0.8,20,175.59375,353,88,82,69,412,839,38.4,24,209.484375,362.953125,117.515625,MISMATCH
+mobile,/api,393,851,5973,24,28.8,-0.48,20,160,353,86.390625,0,0,412,839,38.4,24,177.5,362.953125,78.34375,MISMATCH
+mobile,/pricing,393,851,9864,32,35.2,-0.64,20,104,353,105.5625,0,0,412,839,32,24,173.21875,364,48,MISMATCH
