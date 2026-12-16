@@ -1,0 +1,14 @@
+chunk,bytes,literal_import_count,role_from_filename,status
+script_main.pRM86m_3.mjs,21801,4,Entrypoint,FETCHED_METADATA
+rolldown-runtime.Bi-D_2cA.mjs,244,0,Bundler runtime,FETCHED_METADATA
+react.DKD0aX3P.mjs,145096,1,React,FETCHED_METADATA
+framer.NMV5GG5w.mjs,430689,3,Framer,FETCHED_METADATA
+motion.BZlvyvJX.mjs,156138,2,Motion,FETCHED_METADATA
+toplevel-deps.Cj_OsFTq.mjs,274667,4,Shared dependencies,FETCHED_METADATA
+lAccanG3UwemAACUCE5_CSWujohXSDxmSzfjEXCi7KQ.BVLE6XB1.mjs,628119,19,Opaque application chunk,FETCHED_METADATA
+/_vercel/speed-insights/script.js,20277,0,Telemetry,FETCHED_METADATA
+AgentFlow.B7kIWe51.mjs,,,Named component,DISCOVERED_NOT_FETCHED
+HalfTone.CJ8AZRtW.mjs,,,Named component,DISCOVERED_NOT_FETCHED
+Progress_bar.DNrOEHsc.mjs,,,Named component,DISCOVERED_NOT_FETCHED
+SlottedFaceCarousel.DGojJ8D5.mjs,,,Named component,DISCOVERED_NOT_FETCHED
+LogosCarousel.BuITrYw-.mjs,,,Named component,DISCOVERED_NOT_FETCHED

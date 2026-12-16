@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-16",
+  "commit": "03ac8f3fac52bc877f1d9300d58ffe22cd095c7c",
+  "ci": {
+    "baselineRun": 49715639808,
+    "latestRun": 49715705679,
+    "conclusion": "success",
+    "baselineUnitTests": 4,
+    "baselineFailures": 0,
+    "baselineBuildMs": 834,
+    "latestArtifact": 16962495083
+  },
+  "audit": {
+    "run": 49715705771,
+    "artifact": 16960149712,
+    "artifactZipSha256": "d67894d4d36fa3d2bb539212b784ad230f9471a9a15bba6ec7ea958753171a1f",
+    "requests": 17,
+    "homeStatus": 200,
+    "homeBytes": 739066,
+    "homeSha256": "e1fabe79ab8cbf9e2ab527c6b3d1b2ea0ccb018fa42ba1e1a756c51a1a43e876",
+    "scriptsRead": 8,
+    "discoveredScriptUrls": 27,
+    "remainingQueue": 18,
+    "mapChecks": 8,
+    "validEmptyMaps": 7,
+    "map404": 1,
+    "mapBytes": 74,
+    "commonMapSha256": "dbda03002f0fe224900e5452994fd5cc15ff91152304e5b96bee2ce48ee2934b",
+    "sourceCount": 0,
+    "embeddedCount": 0,
+    "frameworkHints": [
+      "framerusercontent.com",
+      "data-framer",
+      "modulepreload"
+    ],
+    "stop": null
+  }
+}

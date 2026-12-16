@@ -1,13 +1,17 @@
 {
-  "sourceMaps": "HOLD",
-  "originalBundles": "HOLD",
-  "originalModuleGraph": "HOLD",
+  "sourceMaps": "SAMPLED_EMPTY_7_OF_7",
+  "originalSourceRecovery": "HOLD",
+  "originalBundles": "PASS_SAMPLED_8",
+  "originalModuleGraph": "HOLD_PARTIAL_LITERAL_IMPORTS",
   "originalRouter": "HOLD",
   "visualParity": "HOLD",
   "apiParity": "HOLD",
   "publicRouteRegistry": "OBSERVED",
   "pricing": "INDEPENDENT_IMPLEMENTATION",
-  "build": "PENDING_CI",
-  "test": "PENDING_CI",
-  "deployment": "NOT_REQUESTED"
+  "build": "PASS",
+  "test": "PASS_4",
+  "browser": "NOT_RUN",
+  "lockfile": "ARTIFACT_ONLY",
+  "deployment": "NOT_REQUESTED",
+  "evidence": "recovery/evidence-v1.json"
 }
