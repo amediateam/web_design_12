@@ -1,0 +1,3 @@
+import Section from '../components/ui/Section';
+import { origin } from '../config/routes';
+export default function Developers(){return <><section className="hero"><h1>Developer integration overview</h1><p>A conceptual sequence for a real-time video conversation.</p><a className="cta" href={origin+'/docs'}>Official documentation</a></section><Section title="Conversation pipeline"><ol>{['Audio input','Speech recognition','Language model','Speech synthesis','Video rendering','Streaming delivery'].map(s=><li key={s}>{s}</li>)}</ol></Section><Section title="Implementation boundary"><p>Official SDK contracts require independent validation. No original backend or credentials are included.</p></Section></>;}

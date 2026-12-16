@@ -1,0 +1,13 @@
+{
+  "sourceMaps": "HOLD",
+  "originalBundles": "HOLD",
+  "originalModuleGraph": "HOLD",
+  "originalRouter": "HOLD",
+  "visualParity": "HOLD",
+  "apiParity": "HOLD",
+  "publicRouteRegistry": "OBSERVED",
+  "pricing": "INDEPENDENT_IMPLEMENTATION",
+  "build": "PENDING_CI",
+  "test": "PENDING_CI",
+  "deployment": "NOT_REQUESTED"
+}

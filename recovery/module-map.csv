@@ -1,0 +1,13 @@
+observable_feature,target_file,evidence_status
+Home sections,src/pages/Home.tsx,INFERRED_FROM_PUBLIC_UI
+Avatar role selection,src/components/avatar/AvatarDemo.tsx,LOCAL_STUB
+Pricing estimator,src/utils/pricing.ts,INDEPENDENT_IMPLEMENTATION
+Pricing page,src/pages/Pricing.tsx,INFERRED_FROM_PUBLIC_UI
+Developer overview,src/pages/Developers.tsx,INFERRED_FROM_PUBLIC_UI
+Avatar page,src/pages/Avatars.tsx,INFERRED_FROM_PUBLIC_UI
+Navigation and footer,src/components/layout/Layout.tsx,INFERRED_FROM_PUBLIC_UI
+Route registry,src/config/routes.ts,PUBLIC_URL_EVIDENCE
+Menu state,src/hooks/useDisclosure.ts,INFERRED
+Lazy loading,src/app/App.tsx,NEW_ARCHITECTURE
+Other pages,src/pages/RouteReference.tsx,PLACEHOLDER
+Original API,src/services/README.md,HOLD
