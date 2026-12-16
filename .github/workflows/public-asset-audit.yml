@@ -1,0 +1,22 @@
+name: Public asset metadata audit
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - scripts/audit_public_assets.py
+      - .github/workflows/public-asset-audit.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/audit_public_assets.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-asset-audit-metadata
+          path: artifacts/public-asset-audit.json

@@ -1,0 +1,4 @@
+# Source map audit protocol
+Run python3 scripts/audit_public_assets.py from a network-enabled environment. An initial direct request from the assistant container failed DNS resolution. No source map found is NOT the same as no source map exists.
+The script starts with public home HTML, parses script and modulepreload references, follows literal ESM references (max 8 scripts), checks SourceMap and X-SourceMap response headers, sourceMappingURL comments, and a conventional adjacent .map candidate. Inline maps are flagged but not decoded. It stops on 401/403/429, does not authenticate, and limits hosts and bytes. It stores metadata and hashes, not raw third-party source, maps, or media. Not a comprehensive crawl or a JS AST parser.
+GitHub Actions is configured to run the audit and publish metadata only. Results pending verification. A successful workflow exit does not prove map availability: inspect JSON.
