@@ -1,0 +1,25 @@
+name: Public runtime observations V3
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: [scripts/runtime-observe-v3.mjs, .github/workflows/runtime-v3.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/runtime-observe-v3.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-runtime-v3
+          path: artifacts/runtime-v3/
