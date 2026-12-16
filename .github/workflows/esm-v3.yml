@@ -1,0 +1,28 @@
+name: ESM frontier V3
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: [scripts/audit_esm_v3.py, .github/workflows/esm-v3.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: gh run download 49716187452 -n esm-graph-v2 -D baseline-v2
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: python3 scripts/audit_esm_v3.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: esm-frontier-v3
+          path: artifacts/esm-v3/
