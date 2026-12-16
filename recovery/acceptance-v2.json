@@ -1,13 +1,18 @@
 {
   "v1": "recovery/acceptance.json",
+  "evidence": "recovery/evidence-v2.json",
   "originalSourceRecovery": "HOLD",
   "originalRouter": "HOLD",
   "visualParity": "HOLD",
   "apiParity": "HOLD",
-  "fullGraph": "HOLD",
-  "esmAudit": "PENDING_CI",
-  "componentLab": "IMPLEMENTED_INDEPENDENTLY",
-  "browser": "PENDING_CI",
-  "lockfile": "PENDING_CI",
+  "fullGraph": "HOLD_72_QUEUED",
+  "esmAudit": "PASS_SAMPLED_40",
+  "v1RemainingResources": "PASS_18_OF_18",
+  "sourceMaps": "SAMPLED_EMPTY_39_OF_39",
+  "componentLab": "PASS_INDEPENDENT_LOCAL_BEHAVIOR",
+  "browser": "PASS_63",
+  "build": "PASS",
+  "unit": "PASS_4",
+  "lockfile": "PASS_COMMITTED_MATCHED_ARTIFACT",
   "deployment": "NOT_REQUESTED"
 }

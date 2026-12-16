@@ -1,0 +1,72 @@
+{
+  "baseline": "f442e1e553cb41e8e9c89ea304487007f54c8e12",
+  "audit": {
+    "commit": "c1802e93b1f1ca78361874a18616b1d88ec0205e",
+    "run": 49716187452,
+    "artifact": 16962236674,
+    "zipSha256": "96ad025f94c4fc824b7c68575f36d1cb545ec04b68e606109ae450b469502ae6",
+    "files": {
+      "edges.csv": "84ae85838b4d1bbf5fffd2fb71c9ac0fa99c39d94c607a1852e2b863bf79d00d",
+      "esm-graph.json": "1b6f7fa7f559566a818258c83d187748ca22aa041f06162c0836d8da324edd20",
+      "modules.csv": "93b53dfcd37541a011f37118ca42a4479b178dc8a7f8e9b2c31514be7ea6535c"
+    },
+    "requests": 81,
+    "http200": 80,
+    "http404": 1,
+    "stop": null,
+    "modules": 40,
+    "seedCoverage": 26,
+    "seedTotal": 26,
+    "priorPendingCovered": 18,
+    "priorHashesMatched": 8,
+    "priorHashesTotal": 8,
+    "bytes": 3564829,
+    "parseOK": 40,
+    "uniqueEdges": 341,
+    "staticEdges": 291,
+    "dynamicEdges": 50,
+    "exportEntries": 408,
+    "importOccurrences": 342,
+    "nonliteralDynamicImports": 1,
+    "graphNodes": 112,
+    "edgesToFetched": 216,
+    "edgesToUnfetched": 125,
+    "remainingAllowedQueue": 72,
+    "emptyMaps": 39,
+    "map404": 1,
+    "embeddedSources": 0,
+    "homeChanged": true,
+    "homeSha256": "4221fd65f1285d73b8e4587dda369b9f0d14483db736e3a64a03355311b0b2aa"
+  },
+  "browser": {
+    "commit": "f6e16afce63e64ec83a01c702f3f153e3d413efb",
+    "run": 49716395758,
+    "artifact": 16961981407,
+    "zipSha256": "5914ac52c3e05aab6b2f62496c08590a3e6e84f2ccbe6f4e3cb434e809e8adaa",
+    "reportSha256": "85d84327f63a6bf52f323ad9c481666455e608e8378f7e97ca5efd75531ee401",
+    "tests": 63,
+    "passed": 63,
+    "unexpected": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "desktop": 21,
+    "mobile": 21,
+    "tablet": 21,
+    "pngVerified": 51,
+    "unitTests": 4,
+    "buildMs": 894,
+    "failedPriorRuns": [
+      49716258624,
+      49716288689
+    ],
+    "failureReason": "Ubuntu 26.04 unsupported by selected Playwright; pinned Ubuntu 24.04"
+  },
+  "lockfile": {
+    "commit": "08bd5defc7d08e2a185a60fb10161cd9751f0cbf",
+    "packages": 128,
+    "bytes": 65317,
+    "sha256": "0c89f1812484097bc237e41ac20e1466abea631efd29ce7b715ae2a0975c1b5b",
+    "gitBlob": "c0c0ff37b4c3ccac77ec256df52d15ef04cc57d3",
+    "matchesBuildArtifact": true
+  }
+}

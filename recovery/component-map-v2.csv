@@ -1,0 +1,6 @@
+original_chunk,bytes,imports,exports,sha256,observed_dependencies,independent_target,behavior_parity
+AgentFlow.B7kIWe51.mjs,10392,4,4,2e593ea35d5d443a79937c36579d8cd984e9d3f18a1e12e72df9acb0761c2618,React;Framer;Motion;Rolldown,AgentFlow.tsx,HOLD
+HalfTone.CJ8AZRtW.mjs,17246,4,2,78cf88a588af154319b5963c8581f78d7d208d38c1426dde6dd12b100e6d7e8b,React;Framer;Motion;Rolldown,HalfTone.tsx,HOLD
+Progress_bar.DNrOEHsc.mjs,1076,4,2,1c135897ac9b9d155987f2d2830fb35a32418fbe874ad76364cbfb55c65577fd,React;Framer;Motion;Rolldown,ProgressBar.tsx,HOLD
+SlottedFaceCarousel.DGojJ8D5.mjs,40222,6,18,63d91b47b875fae5b352ce492bd3dd7335b5bdb8ba83a4b9300f939b6fe5b526,React;Framer;Motion;Rolldown;Shared;OVJIgttDv.BcWsCG1E.mjs,SlottedFaceCarousel.tsx,HOLD
+LogosCarousel.BuITrYw-.mjs,13322,3,2,9022bbd437b790f1e13f1c45eead55a1be183e76b386dce3819889d64e5c6302,React;Framer;Rolldown,LogosCarousel.tsx,HOLD
