@@ -1,0 +1,25 @@
+name: Multi breakpoint discovery V4.2
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: [scripts/wrapping-v42.mjs, .github/workflows/wrapping-v42.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: npx playwright install chromium
+      - run: node scripts/wrapping-v42.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wrapping-v42
+          path: artifacts/wrapping-v42/
