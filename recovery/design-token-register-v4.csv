@@ -1,0 +1,14 @@
+scope,token,observed_value,local_value,status
+home,H1 desktop/tablet/mobile,40px,40px,PASS_SAMPLED
+api,H1 desktop/narrow,32px/24px,32px/24px,PASS_SAMPLED
+pricing,H1 desktop/narrow,40px/32px,40px/32px,PASS_SAMPLED
+H1,font weight,500,500,PASS_SAMPLED_CSS
+home and pricing,H1 line height,1.1,1.1,PASS_SAMPLED_CSS
+api,H1 line height,1.2,1.2,PASS_SAMPLED_CSS
+H1,tracking,-0.02em,-0.02em,PASS_12_NUMERIC_COMPARISONS
+H1,font family,Inter,Inter local or Arial fallback,HOLD_GLYPH_PARITY
+api and pricing,breakpoint,between sampled widths 768 and 1024,1000px,HYPOTHESIS
+pricing,header height,72px/64px,72px/64px,PASS_SAMPLED
+pricing,nav width and x,measured,independent,HOLD_REGRESSION
+H1,height,measured,independent,HOLD_12_REGRESSIONS
+motion,duration and easing,V3 observed 600ms and cubic-bezier(0.22;1;0.36;1),600ms and same easing,INDEPENDENT_DEMO_ONLY

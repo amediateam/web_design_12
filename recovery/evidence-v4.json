@@ -1,0 +1,115 @@
+{
+  "baseline": {
+    "commit": "af96fcbfb379cc98c3510389adb858a3319da5db",
+    "finalRun": 49717907162,
+    "status": "success",
+    "historicalModuleRecordsPreserved": 112,
+    "historicalEdgesPreserved": 754
+  },
+  "esm": {
+    "commit": "11724f3972df20725140735aae1d1789567491ee",
+    "run": 49719490410,
+    "artifact": 16963517128,
+    "zipSha256": "d501e758298418961c21540de1e9c94e4b69fb5a9297528e5b0ae9308c2a38da",
+    "files": {
+      "cumulative-edges.csv": "2ac5b6ca0ddd38614cde2cfe8f150163c7fdb66c0ecf8cb174dde1ac163108b5",
+      "cumulative-modules.csv": "07920fd70fd640fb7b787aedd68f3e2f81c486312b77e028d8594b4738bfa776",
+      "esm-delta.json": "b696eff0689f6c502ec5b68d0e8038c0eefc51b6fb396e925e8b21363f7fee6a"
+    },
+    "attempted": 37,
+    "fetched": 37,
+    "parseOK": 37,
+    "http200": 74,
+    "emptyMaps": 37,
+    "cumulativeEmptyMaps": 148,
+    "modules": 149,
+    "edges": 889,
+    "staticEdges": 802,
+    "dynamicEdges": 87,
+    "exportEntries": 824,
+    "bytes": 6553243,
+    "remaining": 22,
+    "stop": null
+  },
+  "oracle": {
+    "commit": "f35a67bf7875f5c281ceb5d153aab3284c107721",
+    "run": 49719643264,
+    "artifact": 16963387455,
+    "zipSha256": "e690d5708131cbabc256c3ed30071e7e7f375c37806cd94c86e4fae6d82f1228",
+    "jsonSha256": "9f14603ecdf0404b89aacc3951d1bcf7c1cb626c36eaf507dc776ed84a37a518",
+    "measured": 18,
+    "sameViewportTriples": 18,
+    "comparisons": 194,
+    "improved": 132,
+    "worse": 16,
+    "unchanged": 46,
+    "exact": 171,
+    "calibration": {
+      "samples": 9,
+      "comparisons": 97,
+      "improved": 67,
+      "worse": 8,
+      "unchanged": 22,
+      "exact": 85
+    },
+    "holdout": {
+      "samples": 9,
+      "comparisons": 97,
+      "improved": 65,
+      "worse": 8,
+      "unchanged": 24,
+      "exact": 86
+    },
+    "motion": {
+      "initialRecords": 105,
+      "settledRecords": 30,
+      "initialTargets": {
+        "SPAN": 53,
+        "DIV": 52
+      },
+      "settledTargets": {
+        "SPAN": 28,
+        "DIV": 2
+      },
+      "targetNamedInitial": 1,
+      "targetNamedSettled": 1,
+      "initialDurationsMs": {
+        "100": 3,
+        "150": 1,
+        "300": 13,
+        "400": 52,
+        "500": 34,
+        "650": 1,
+        "900": 1
+      },
+      "settledDurationsMs": {
+        "400": 28,
+        "650": 1,
+        "900": 1
+      }
+    },
+    "stop": null,
+    "limitations": "Sequential resize, bounded public observation, different independent text/font assets, no original raster parity; semantic nav comparisons are sampled and not necessarily equivalent targets."
+  },
+  "browser": {
+    "commit": "f35a67bf7875f5c281ceb5d153aab3284c107721",
+    "run": 49719643181,
+    "artifact": 16963232109,
+    "zipSha256": "cfa0465246ed7f83ce8b28c655d1927c71ab210d1ef00ce9e9cce5c60cefd1b8",
+    "reportSha256": "999e914be1466871c40fb84a0e01bc81f71770d11095072a61d169acd59ca25f",
+    "rasterSha256": "413a3e5b7d10476ad2f3cd7913c68671836c319c569e284d18d067e4dabfb1a2",
+    "tests": 87,
+    "passed": 87,
+    "flaky": 0,
+    "failed": 0,
+    "skipped": 0,
+    "unitPassed": 4,
+    "buildMs": 773,
+    "pngVerified": 54,
+    "protectedPairs": 54,
+    "pixelExact": 54,
+    "byteExact": 54,
+    "lockfileUnchanged": true,
+    "lockfileSha256": "0c89f1812484097bc237e41ac20e1466abea631efd29ce7b715ae2a0975c1b5b"
+  }
+}

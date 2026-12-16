@@ -1,0 +1,9 @@
+selector,field,samples,exact,baseline_mean_abs_error,candidate_mean_abs_error
+h1,fontSize,18,18,15.0489,0
+h1,lineHeight,18,18,15.9054,0
+h1,letterSpacing,12,12,2.0353,0
+h1,fontWeight,18,18,200,0
+h1,x,18,18,10.2222,0
+h1,y,18,18,45.6458,0
+h1,width,18,18,141.1632,0
+h1,height,18,3,56.6597,40.487
