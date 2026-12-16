@@ -1,0 +1,28 @@
+name: ESM frontier V4.1
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: [scripts/audit_esm_v41.py, .github/workflows/esm-v41.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: gh run download 49719490410 -n esm-frontier-v4 -D baseline-v4
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: python3 scripts/audit_esm_v41.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: esm-frontier-v41
+          path: artifacts/esm-v41/
