@@ -1,0 +1,24 @@
+name: ESM metadata V2
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: [scripts/audit_esm_v2.py, scripts/esm-metadata.mjs, recovery/v2-seeds.json, .github/workflows/esm-v2.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: python3 scripts/audit_esm_v2.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: esm-graph-v2
+          path: artifacts/
